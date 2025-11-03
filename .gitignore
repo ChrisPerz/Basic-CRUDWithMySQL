@@ -1,0 +1,78 @@
+# Visual Studio / .NET core
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+bin/
+obj/
+out/
+*.dll
+*.exe
+*.app
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+*.nuget.props
+*.nuspec
+
+# Rider
+.idea/
+*.sln.iml
+
+# ASP.NET / IIS
+appsettings.Development.json
+appsettings.*.Secrets.json
+secrets.json
+*.Publish.xml
+
+# EF Core
+*.db
+*.db-shm
+*.db-wal
+*.mdf
+*.ldf
+
+# SQL Server Data Tools
+*.dbmdl
+
+# Redis, cache, logs
+*.log
+*.cache
+
+# User-specific files
+*.dotCover
+*.ncrunch*
+*.userprefs
+
+# OS generated
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# JetBrains Rider
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Docker
+docker-compose.override.yml
+.env
+
+# Node (if using front-end)
+node_modules/
+dist/
+
+# Coverage & test
+coverage/
+*.coverage
+*.coveragexml
+TestResults/
